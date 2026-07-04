@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Track Your Order | Breathify</title>
+<link rel="icon" type="image/png" href="/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap site__row">
+    <a href="/" class="site__logo"><img src="/images/logo.png" alt="Breathify"></a>
+    <nav class="site__nav">
+      <a href="/#benefits">Benefits</a>
+      <a href="/#how-it-works">How it works</a>
+      <a href="/#reviews">Reviews</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/track-order.html">Track order</a>
+    </nav>
+    <div class="site__cta"><a href="/#buy" class="btn btn-primary">Buy now</a></div>
+  </div>
+</header>
+
+<div class="page-head wrap">
+  <h1>Track your order</h1>
+</div>
+
+<section class="prose wrap" style="max-width:640px;">
+  <p>Orders are dispatched within 1–2 working days, and you'll receive a tracking link by SMS or email once your order ships. If it's been longer than that, share your order details below and we'll send you a status update within 24 hours.</p>
+
+  <form class="order-card" style="margin-top:24px;" name="track-order" method="POST" data-netlify="true" action="/thank-you.html">
+    <input type="hidden" name="form-name" value="track-order">
+    <div class="field">
+      <label for="t_name">Name</label>
+      <input id="t_name" name="name" type="text" required>
+    </div>
+    <div class="row2">
+      <div class="field">
+        <label for="t_phone">Phone number used at checkout</label>
+        <input id="t_phone" name="phone" type="tel" required>
+      </div>
+      <div class="field">
+        <label for="t_order">Order ID (from your confirmation email)</label>
+        <input id="t_order" name="order_id" type="text">
+      </div>
+    </div>
+    <button type="submit" class="btn btn-primary btn-block">Request status update</button>
+  </form>
+
+  <p style="margin-top:24px;font-size:0.9rem;color:var(--ink-soft);">Prefer email? Write to <a href="mailto:breathify.official@gmail.com">breathify.official@gmail.com</a> with your order ID.</p>
+</section>
+
+<footer class="site">
+  <div class="wrap footer__bottom">
+    <span>© 2026 Breathify · Kalyanpur, 205, Surya Residency, Kanpur, UP 208017, India</span>
+    <span><a href="mailto:breathify.official@gmail.com">breathify.official@gmail.com</a></span>
+  </div>
+</footer>
+</body>
+</html>
