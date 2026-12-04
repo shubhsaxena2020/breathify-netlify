@@ -1,0 +1,97 @@
+{
+  ".netlify/state.json": {
+    "mtime": 1783188151.8133936,
+    "ast_hash": "441e870b4e53a308ec6c2fea092e2124",
+    "semantic_hash": ""
+  },
+  "js/main.js": {
+    "mtime": 1783188019.2611418,
+    "ast_hash": "978879569e0d3bdeb4ea6290d47bd667",
+    "semantic_hash": ""
+  },
+  "contact.html": {
+    "mtime": 1783187907.4726973,
+    "ast_hash": "9db79c0e189cc7f2d4b3ffeed58d6b39",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1783187805.8961484,
+    "ast_hash": "97360cae11e2ba96bdcd5dea1f6251c8",
+    "semantic_hash": ""
+  },
+  "policies/privacy-policy.html": {
+    "mtime": 1783187870.7928336,
+    "ast_hash": "3f90368159ff9f02a2160741246f14a1",
+    "semantic_hash": ""
+  },
+  "policies/refund-policy.html": {
+    "mtime": 1783187838.4912903,
+    "ast_hash": "8b64f4b8ef4e0ec4bc7a011c199c8606",
+    "semantic_hash": ""
+  },
+  "policies/shipping-policy.html": {
+    "mtime": 1783187853.1461868,
+    "ast_hash": "86544d0dfb92a1007fd5ddf4b3ecfe0c",
+    "semantic_hash": ""
+  },
+  "policies/terms-of-service.html": {
+    "mtime": 1783187892.7347896,
+    "ast_hash": "444a64f9cd6b7c1650e29b38bd725303",
+    "semantic_hash": ""
+  },
+  "thank-you.html": {
+    "mtime": 1783187927.9295995,
+    "ast_hash": "2b347a959ea90b6302c1286d004b4134",
+    "semantic_hash": ""
+  },
+  "track-order.html": {
+    "mtime": 1783187919.0421278,
+    "ast_hash": "d8350d100ce4b0ad546b46415f3d70d7",
+    "semantic_hash": ""
+  },
+  "images/favicon.png": {
+    "mtime": 1783187656.1288083,
+    "ast_hash": "4997a2c3e2f481aaf772e8cbf9f80f26",
+    "semantic_hash": ""
+  },
+  "images/logo.png": {
+    "mtime": 1783187653.4712732,
+    "ast_hash": "1ae8be77d7596e1d8de98d78aeb32f5c",
+    "semantic_hash": ""
+  },
+  "images/product-1.webp": {
+    "mtime": 1783187647.976205,
+    "ast_hash": "37f229402949e3db843742c6a306bdda",
+    "semantic_hash": ""
+  },
+  "images/product-2.webp": {
+    "mtime": 1783187648.5925367,
+    "ast_hash": "4d9e16d3d3b19d6909eadef366eb245a",
+    "semantic_hash": ""
+  },
+  "images/product-3.webp": {
+    "mtime": 1783187649.2941253,
+    "ast_hash": "12ca67a115fe71573bbe666413c160d7",
+    "semantic_hash": ""
+  },
+  "images/product-4.webp": {
+    "mtime": 1783187649.971202,
+    "ast_hash": "52441a7ffaefb9ad41a1eacb9c577dc1",
+    "semantic_hash": ""
+  },
+  "images/product-5.webp": {
+    "mtime": 1783187650.706832,
+    "ast_hash": "f2d834ac3317712c94532377dbca7c04",
+    "semantic_hash": ""
+  },
+  "images/product-6.webp": {
+    "mtime": 1783187651.393089,
+    "ast_hash": "17ddd44fc9af993bd2a0a7a908871ee9",
+    "semantic_hash": ""
+  },
+  "images/product-7.webp": {
+    "mtime": 1783187652.059712,
+    "ast_hash": "f2403abdb1439d68349bf17a5f27c7d8",
+    "semantic_hash": ""
+  }
+}

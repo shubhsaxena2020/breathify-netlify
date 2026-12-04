@@ -1,0 +1,101 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "main.js",
+      "file_type": "code",
+      "source_file": "js/main.js",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "js_main",
+      "community": 0,
+      "norm_label": "main.js"
+    },
+    {
+      "label": "galleryMain",
+      "file_type": "code",
+      "source_file": "js/main.js",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "js_main_gallerymain",
+      "community": 0,
+      "norm_label": "gallerymain"
+    },
+    {
+      "label": "galleryThumbs",
+      "file_type": "code",
+      "source_file": "js/main.js",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "js_main_gallerythumbs",
+      "community": 0,
+      "norm_label": "gallerythumbs"
+    },
+    {
+      "label": "revealEls",
+      "file_type": "code",
+      "source_file": "js/main.js",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "js_main_revealels",
+      "community": 0,
+      "norm_label": "revealels"
+    },
+    {
+      "label": "orderForm",
+      "file_type": "code",
+      "source_file": "js/main.js",
+      "source_location": "L38",
+      "_origin": "ast",
+      "id": "js_main_orderform",
+      "community": 0,
+      "norm_label": "orderform"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/main.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "js_main",
+      "target": "js_main_gallerymain",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/main.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "js_main",
+      "target": "js_main_gallerythumbs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/main.js",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "js_main",
+      "target": "js_main_orderform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "js/main.js",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "js_main",
+      "target": "js_main_revealels",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "6788dd3eac4003ea90aad43009df7dc22c621bac"
+}
